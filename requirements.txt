@@ -1,0 +1,21 @@
+# Install torch + torchvision FIRST, separately for each pc (see README).
+# Then: pip install -r requirements.txt
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+jupyter
+ipykernel
+
+# images
+Pillow
+
+# audio
+librosa
+soundfile
+
+# Hugging Face (network 2)
+transformers
+accelerate
