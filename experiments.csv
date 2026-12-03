@@ -1,2 +1,9 @@
 date,network,data,what_changed,epochs,time_min,pc,train_score,val_score,conclusion
 2026-12-03,1,net1_all,baseline: sound + cover + table,40,86,9070 XT,0.421,0.304,
+2026-12-03,1,net1_A1_cosine,cosine learning rate,40,86,9070 XT,0.421,0.302,
+2026-12-03,1,net1_A2_wide,cosine + 2x filters sound,40,97,9070 XT,0.413,0.317,
+2026-12-03,1,net1_B1_sound,only sound,40,82,9070 XT,0.335,0.290,
+2026-12-03,1,net1_B3_sound_cover,sound + cover,40,94,9070 XT,0.371,0.288,
+2026-12-03,1,net1_B2_sound_table,sound + table,40,84,9070 XT,0.391,0.324,
+2026-12-03,1,net1_40,40 genres, sound + table,40,59,9070 XT,0.624,0.587,
+2026-12-03,1,net1_40_weights,40 genres, sound + table, class weights,40,64,9070 XT,0.627,0.580,
