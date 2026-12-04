@@ -7,3 +7,4 @@ date,network,data,what_changed,epochs,time_min,pc,train_score,val_score,conclusi
 2026-12-03,1,net1_B2_sound_table,sound + table,40,84,9070 XT,0.391,0.324,
 2026-12-03,1,net1_40,40 genres, sound + table,40,59,9070 XT,0.624,0.587,
 2026-12-03,1,net1_40_weights,40 genres, sound + table, class weights,40,64,9070 XT,0.627,0.580,
+2026-12-04,1,net1_40_long,40 genres, sound + table, 60 epochs,60,64,9070 XT,0.666,0.606,
