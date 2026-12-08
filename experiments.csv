@@ -8,3 +8,7 @@ date,network,data,what_changed,epochs,time_min,pc,train_score,val_score,conclusi
 2026-12-03,1,net1_40,40 genres, sound + table,40,59,9070 XT,0.624,0.587,
 2026-12-03,1,net1_40_weights,40 genres, sound + table, class weights,40,64,9070 XT,0.627,0.580,
 2026-12-04,1,net1_40_long,40 genres, sound + table, 60 epochs,60,64,9070 XT,0.666,0.606,
+2026-12-08,2,net2_head,covers, SigLIP 2 frozen, only head,5,4,9070 XT,0.515,0.354,
+2026-12-08,2,net2_full,covers, SigLIP 2 full fine-tune,8,10,9070 XT,0.985,0.358,
+2026-12-08,2,net2_last4,covers, SigLIP 2 last 4 layers + head,8,7,9070 XT,0.969,0.391,
+2026-12-08,2,net2_lowlr,covers, SigLIP 2 full fine-tune, lr 1e-5,8,10,9070 XT,0.956,0.356,
